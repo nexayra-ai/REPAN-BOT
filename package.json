@@ -1,0 +1,14 @@
+{
+  "name": "repan-bot",
+  "version": "1.0.0",
+  "description": "Bot de Telegram para cargar ventas en Re Pan CRM (Supabase)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
